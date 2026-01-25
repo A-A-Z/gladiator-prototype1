@@ -1,4 +1,5 @@
 import { MoveBox } from './MoveBox'
+import '../assets/move-list.css'
 
 import type { FC } from 'react'
 

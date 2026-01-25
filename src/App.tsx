@@ -1,7 +1,11 @@
+import { Play } from './views/Play'
+import './assets/common.css'
+import './assets/layout.css'
+
 const App = () => {
   return (
     <>
-      <main>Test</main>
+      <Play />
     </>
   )
 }

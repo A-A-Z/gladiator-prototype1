@@ -1,0 +1,7 @@
+.move-box {
+  aspect-ratio: 1 / 1;
+  border: 1px solid #555;
+  border-radius: 4px;
+  height: auto;
+  width: var(--move-box-size);
+}
